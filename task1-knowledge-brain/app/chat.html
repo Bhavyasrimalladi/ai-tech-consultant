@@ -6,27 +6,60 @@
     <title>Knowledge Brain</title>
     <style>
         body {
-            font-family: system-ui, sans-serif;
-            max-width: 700px;
-            margin: 2rem auto;
-            padding: 0 1rem;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            background: #F3F6F9;
+            color: #14213D;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2.5rem 1rem;
+            line-height: 1.6;
+        }
+
+        h1 {
+            margin: 0 0 1.5rem;
+            border-bottom: 4px solid #0F766E;
+            padding-bottom: .5rem;
         }
 
         input {
             width: 75%;
-            padding: .6rem;
+            padding: .75rem 1rem;
+            font: inherit;
+            border: 1px solid #B8C4D6;
+            border-radius: 8px;
         }
 
         button {
-            padding: .6rem 1rem;
+            padding: .75rem 1.4rem;
+            font: inherit;
+            font-weight: 600;
+            background: #0F766E;
+            color: #fff;
+            border: 0;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #115E59;
+        }
+
+        input:focus,
+        button:focus-visible {
+            outline: 3px solid #F59E0B;
         }
 
         .card {
-            border: 1px solid #ccc;
+            background: #fff;
+            border-left: 4px solid #0F766E;
             border-radius: 8px;
-            padding: 1rem;
-            margin-top: 1rem;
+            padding: 1rem 1.25rem;
+            margin-top: 1.25rem;
             white-space: pre-wrap;
+        }
+
+        a {
+            color: #0F766E;
         }
     </style>
 </head>
