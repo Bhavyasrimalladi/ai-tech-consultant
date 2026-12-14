@@ -11,3 +11,9 @@ update.log
 *.log
 .vscode/
 .mypy_cache/
+
+.env
+*.zip
+*.log
+.vscode/
+.mypy_cache/
