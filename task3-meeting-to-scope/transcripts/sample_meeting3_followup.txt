@@ -1,0 +1,11 @@
+(Scripted sample, not a recording. Follow-up to the gym directory meeting.)
+Consultant: What has changed?
+Client: Add yearly plans with about two months free.
+Consultant: Search?
+Client: Location only. Remove price and workout type for now.
+Consultant: Emails?
+Client: Keep the welcome email, drop the payment reminder.
+Consultant: Anything new?
+Client: Online class booking showing seats left, at launch if possible. I have not decided about paying at booking.
+Consultant: Launch date?
+Client: I would prefer six weeks.

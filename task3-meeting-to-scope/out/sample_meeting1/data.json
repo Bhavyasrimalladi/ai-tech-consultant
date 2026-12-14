@@ -1,0 +1,63 @@
+{
+  "requirements": [
+    {
+      "id": "R1",
+      "title": "Gym Listing and Search",
+      "detail": "A website listing gyms and fitness studios where gym owners list their gyms and visitors search."
+    },
+    {
+      "id": "R2",
+      "title": "Subscription Plans",
+      "detail": "Gym owners pay monthly via a basic and a premium plan, where the premium plan shows higher in listings and allows more photos."
+    },
+    {
+      "id": "R3",
+      "title": "Gym Page Details",
+      "detail": "Each gym page must show name, address, opening hours, photos, fees, and activities such as yoga or weights."
+    },
+    {
+      "id": "R4",
+      "title": "Review Moderation",
+      "detail": "Visitors can leave reviews, but they must be approved by the site administrator before appearing."
+    },
+    {
+      "id": "R5",
+      "title": "Visitor Search Filters",
+      "detail": "Visitors can search for gyms by type of workout, price, and location."
+    },
+    {
+      "id": "R6",
+      "title": "Gym Enquiry Form",
+      "detail": "Visitors can contact a gym via an enquiry form that sends the message to the gym owner."
+    },
+    {
+      "id": "R7",
+      "title": "Automated Emails",
+      "detail": "System must send a welcome email and a payment reminder five days before payment is due."
+    },
+    {
+      "id": "R8",
+      "title": "Payments and Refunds",
+      "detail": "Integration with an easy payment service, with refunds to gym owners handled manually by the site owner."
+    },
+    {
+      "id": "R9",
+      "title": "Mobile Responsiveness",
+      "detail": "The website must work well on mobile phones, with no dedicated app for now."
+    },
+    {
+      "id": "R10",
+      "title": "Data Import",
+      "detail": "Import approximately fifty gyms from a spreadsheet."
+    },
+    {
+      "id": "R11",
+      "title": "Design and Branding",
+      "detail": "Modern, clean design using the client's provided logo."
+    }
+  ],
+  "assumptions": [],
+  "dependencies": [],
+  "risks": [],
+  "open_questions": []
+}

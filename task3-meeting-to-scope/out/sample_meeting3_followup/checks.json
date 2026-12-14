@@ -1,0 +1,114 @@
+{
+  "R1": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 23
+  },
+  "R2": {
+    "answered": true,
+    "answer": "To set up recurring membership payments like monthly plans, go to Finance \u00bb Membership Plans, click Edit on the plan, go to the \"Sign Ups & Upgrades\" tab, and add the price to the recurring options. Make sure the Account Type is set to \"Paid\".",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046485-setting-up-recurring-payments"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R3": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 24
+  },
+  "R4": {
+    "answered": true,
+    "answer": "To require that visitor reviews are approved by the site administrator before appearing, go to Finance \u00bb Membership Plans, click Edit on the plan, open the Profile Page tab, and configure the Member Review Settings by setting 'Require All Reviews To be Approved by Admin First' to YES.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R5": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 25
+  },
+  "R6": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 26
+  },
+  "R7": {
+    "answered": true,
+    "answer": "You can use the POST /api/v2/email_auto_sent/create endpoint to create a record for sending a welcome new member email via the API.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108097-api-reference-email-auto-sent"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R8": {
+    "answered": true,
+    "answer": "To handle refunds manually, navigate to My Members, search for the member, click Actions, then Payment History, and select Actions > Refund Payment under the Transactions tab. Note that refunds for these transactions must be processed directly through the payment gateway account.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R9": {
+    "answered": true,
+    "answer": "To ensure your website works well on mobile phones without a dedicated app, you can utilize settings like the Front-End Optimization: Mobile Preloader to improve mobile loading and Pagespeed scores, and follow recommended image sizes to accommodate mobile devices and different screen resolutions.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000238-recommended-image-sizes-homepage-background-image-profile-image-logo-image-"
+      },
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000090018-09-23-22-software-updates"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R10": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 27
+  },
+  "R11": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 28
+  },
+  "R12": {
+    "answered": true,
+    "answer": "To set up recurring yearly membership payments, go to Finance \u00bb Membership Plans, click Edit, navigate to the 'Sign Ups & Upgrades' tab, and scroll down to add the price of the recurring yearly option. Ensure the account type is set to 'Paid'.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046485-setting-up-recurring-payments"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R13": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 29
+  }
+}

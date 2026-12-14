@@ -1,0 +1,21 @@
+(Scripted sample, not a recording)
+Consultant: Tell me about your business.
+Client: A website listing gyms and fitness studios in my city. Gym owners list their gyms, visitors search.
+Consultant: How will you earn money?
+Client: Gym owners pay monthly. A basic and a premium plan. Premium shows higher and has more photos. Maybe three photos for basic, not sure.
+Consultant: What should a gym page show?
+Client: Name, address, opening hours, photos, fees and activities like yoga or weights.
+Consultant: Reviews?
+Client: Yes, but I approve them before they appear.
+Consultant: How should visitors search?
+Client: Better than other sites: by type of workout, price and location.
+Consultant: How do visitors contact a gym?
+Client: An enquiry form that goes to the gym owner.
+Consultant: Automatic emails?
+Client: A welcome email, and a payment reminder five days before it is due.
+Consultant: Payments and refunds?
+Client: Any easy payment service. I want to refund gym owners myself.
+Consultant: Anything else?
+Client: It must work well on phones, no app for now. Import about fifty gyms from a spreadsheet. Modern, clean design. I have a logo.
+Consultant: Budget and launch?
+Client: Small budget, launch in about two months. Show me an estimate first.

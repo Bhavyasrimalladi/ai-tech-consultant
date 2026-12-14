@@ -1,0 +1,48 @@
+{
+  "requirements": [
+    {
+      "id": "R1",
+      "title": "Vendor Directory",
+      "detail": "A site where couples find wedding vendors such as photographers, caterers and decorators."
+    },
+    {
+      "id": "R2",
+      "title": "Vendor Monetization",
+      "detail": "Free at first. Later, featured vendors pay yearly."
+    },
+    {
+      "id": "R3",
+      "title": "Vendor Profile Content",
+      "detail": "Profiles include services, price range, photos, videos, service area and reviews."
+    },
+    {
+      "id": "R4",
+      "title": "Vendor Reviews",
+      "detail": "Only couples who booked that vendor can review. Maybe the vendor confirms it."
+    },
+    {
+      "id": "R5",
+      "title": "Enquiry Form",
+      "detail": "Couples can contact vendors via an enquiry form, ideally sending one enquiry to three to five vendors at once."
+    },
+    {
+      "id": "R6",
+      "title": "Automatic Matching",
+      "detail": "Automatic matching by budget and date."
+    },
+    {
+      "id": "R7",
+      "title": "Calendar Synchronization",
+      "detail": "Vendors sync availability with Google Calendar."
+    },
+    {
+      "id": "R8",
+      "title": "Mobile App",
+      "detail": "A mobile app later."
+    }
+  ],
+  "assumptions": [],
+  "dependencies": [],
+  "risks": [],
+  "open_questions": []
+}

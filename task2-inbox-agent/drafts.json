@@ -1,0 +1,60 @@
+[
+  {
+    "email": {
+      "id": "E01",
+      "from": "priya@example.com",
+      "subject": "Refund a member",
+      "body": "Hi, one of my members paid twice. How do I refund one payment?"
+    },
+    "labels": {
+      "intent": "billing_refund",
+      "urgency": "medium",
+      "question": "How do I refund a duplicate payment for a member?"
+    },
+    "facts": {
+      "answered": true,
+      "answer": "To process a refund, navigate to My Members » Search Members in the admin, search for the member, click \"Actions\", and select \"Payment History\". From the Transactions tab, click Actions » \"Refund Payment\", confirm by clicking \"Yes, Continue\", and the refund will be completed.",
+      "citations": [
+        {
+          "title": "What Do You Need Help With?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work"
+        }
+      ],
+      "ticket_id": null
+    },
+    "draft": "Hi! To process a refund, navigate to My Members » Search Members in the admin, search for the member, click \"Actions\", and select \"Payment History\". From the Transactions tab, click Actions » \"Refund Payment\", confirm by clicking \"Yes, Continue\", and the refund will be completed. Support Team\n\nHelpful articles:\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work",
+    "status": "sent",
+    "final": "Hi! To process a refund, navigate to My Members » Search Members in the admin, search for the member, click \"Actions\", and select \"Payment History\". From the Transactions tab, click Actions » \"Refund Payment\", confirm by clicking \"Yes, Continue\", and the refund will be completed. Support Team\n\nHelpful articles:\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work"
+  },
+  {
+    "email": {
+      "id": "E02",
+      "from": "tom@example.com",
+      "subject": "Stop billing",
+      "body": "A member wants to leave. How do I cancel their recurring subscription? It is urgent, they get charged tomorrow."
+    },
+    "labels": {
+      "intent": "cancellation",
+      "urgency": "high",
+      "question": "How do I cancel a member's recurring subscription before they are charged tomorrow?"
+    },
+    "facts": {
+      "answered": true,
+      "answer": "An admin can end a member's subscription from the admin area by going to Finance » Transaction History, searching for the member, opening the relevant invoice tab, hovering over Actions on the invoice's row, and clicking End Subscription. Alternatively, it can be done from the member's Payment History (Subscriptions tab) by clicking End Subscription under Actions.",
+      "citations": [
+        {
+          "title": "What Do You Need Help With?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders"
+        },
+        {
+          "title": "What Do You Need Help With?",
+          "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history"
+        }
+      ],
+      "ticket_id": null
+    },
+    "draft": "Hi there,\n\nYou can cancel a member's recurring subscription using one of two methods:\n\n1. Go to Finance » Transaction History, search for the member, open the relevant invoice tab, hover over Actions on the invoice's row, and click End Subscription.\n2. Go to the member's Payment History (Subscriptions tab) and click End Subscription under Actions.\n\nBest regards,\nSupport Team\n\nHelpful articles:\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+    "status": "sent",
+    "final": "Hi there,\n\nYou can cancel a member's recurring subscription using one of two methods:\n\n1. Go to Finance » Transaction History, search for the member, open the relevant invoice tab, hover over Actions on the invoice's row, and click End Subscription.\n2. Go to the member's Payment History (Subscriptions tab) and click End Subscription under Actions.\n\nBest regards,\nSupport Team\n\nHelpful articles:\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders\n- What Do You Need Help With?: https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history"
+  }
+]

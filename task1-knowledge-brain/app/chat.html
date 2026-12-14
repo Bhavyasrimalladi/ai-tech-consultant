@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Knowledge Brain</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 700px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        input {
+            width: 75%;
+            padding: .6rem;
+        }
+
+        button {
+            padding: .6rem 1rem;
+        }
+
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 1rem;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Knowledge Brain</h1>
+    <input id="q" placeholder="Ask about the product">
+    <button id="ask">Ask</button>
+    <div id="log"></div>
+    <script>
+        const q = document.getElementById("q");
+
+        function add(card, tag, text) {
+            const el = document.createElement(tag);
+            el.textContent = text;   // textContent never runs HTML
+            card.appendChild(el);
+            return el;
+        }
+
+        async function ask() {
+            const question = q.value.trim();
+            if (question.length < 3) return;
+            const card = document.createElement("div");
+            card.className = "card";
+            add(card, "strong", question);
+            const status = add(card, "p", "Thinking...");
+            document.getElementById("log").prepend(card);
+            try {
+                const response = await fetch("/query", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ question })
+                });
+                if (!response.ok) throw new Error("Server returned " + response.status);
+                const data = await response.json();
+                status.textContent = data.answer;
+                for (const c of data.citations) {
+                    const link = add(add(card, "div", ""), "a", c.title);
+                    if (c.url.startsWith("https://")) { link.href = c.url; link.target = "_blank"; }
+                }
+                if (data.ticket_id) add(card, "p", "Sent to a human expert: ticket " + data.ticket_id);
+            } catch (error) {
+                status.textContent = "Could not get an answer. " + error.message;
+            }
+        }
+
+        document.getElementById("ask").onclick = ask;
+        q.onkeydown = (event) => { if (event.key === "Enter") ask(); };
+    </script>
+</body>
+
+</html>

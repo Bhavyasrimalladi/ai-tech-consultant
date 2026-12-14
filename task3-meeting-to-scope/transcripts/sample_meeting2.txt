@@ -1,0 +1,15 @@
+(Scripted sample, not a recording)
+Consultant: What would you like to build?
+Client: A site where couples find wedding vendors such as photographers, caterers and decorators.
+Consultant: Do vendors pay?
+Client: Free at first. Later, featured vendors pay yearly.
+Consultant: What is on a vendor profile?
+Client: Services, price range, photos, videos, service area and reviews.
+Consultant: Who can review?
+Client: Only couples who booked that vendor. Maybe the vendor confirms it, I am not sure.
+Consultant: How do couples contact vendors?
+Client: An enquiry form, ideally one enquiry to three to five vendors at once.
+Consultant: Anything special?
+Client: Automatic matching by budget and date. Vendors sync availability with Google Calendar. A mobile app later.
+Consultant: Budget, date and priority?
+Client: About three months, price first. Profiles, search and enquiries must be ready first.

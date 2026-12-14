@@ -1,0 +1,55 @@
+{
+  "R1": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 1
+  },
+  "R2": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 2
+  },
+  "R3": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 3
+  },
+  "R4": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 4
+  },
+  "R5": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 5
+  },
+  "R6": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 6
+  },
+  "R7": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 7
+  },
+  "R8": {
+    "answered": true,
+    "answer": "You can turn your website into a mobile application using a URL-based WebView section with a no-code app builder. Alternatively, for an advanced option, a fully native mobile app can be built using custom development and the Brilliant Directories API.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008202-how-to-turn-the-brilliant-directories-directory-website-into-a-mobile-application-for-apple-android"
+      }
+    ],
+    "ticket_id": null
+  }
+}

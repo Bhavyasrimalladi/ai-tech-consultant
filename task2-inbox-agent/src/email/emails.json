@@ -1,0 +1,7 @@
+[
+  {"id": "E01", "from": "priya@example.com", "subject": "Refund a member", "body": "Hi, one of my members paid twice. How do I refund one payment?"},
+  {"id": "E02", "from": "tom@example.com", "subject": "Stop billing", "body": "A member wants to leave. How do I cancel their recurring subscription? It is urgent, they get charged tomorrow."},
+  {"id": "E03", "from": "sara@example.com", "subject": "Payment options", "body": "Which payment gateways can I use on my directory site?"},
+  {"id": "E04", "from": "li@example.com", "subject": "Very unhappy", "body": "My signup page has been confusing my customers all week and nobody has helped. I am frustrated."},
+  {"id": "E05", "from": "omar@example.com", "subject": "Quote for a mobile app", "body": "Can you build a custom mobile app for my directory? Please send a price."}
+]

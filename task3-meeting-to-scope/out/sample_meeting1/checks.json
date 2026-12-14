@@ -1,0 +1,91 @@
+{
+  "R1": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 8
+  },
+  "R2": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 9
+  },
+  "R3": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 10
+  },
+  "R4": {
+    "answered": true,
+    "answer": "To set up reviews so that they must be approved by the site administrator before appearing, go to Finance \u00bb Membership Plans, click Edit on the plan, open the Profile Page tab, and configure the Member Review Settings by setting 'Require All Reviews To be Approved by Admin First' to YES.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000014153-setting-up-how-member-reviews-are-approved-on-the-website"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R5": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 11
+  },
+  "R6": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 12
+  },
+  "R7": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 13
+  },
+  "R8": {
+    "answered": true,
+    "answer": "Refunds for transactions must be processed directly through the payment gateway account, and the admin can issue the refund by navigating to Members \u00bb Search Members, clicking Actions and Payment History, and then selecting Actions \u00bb Refund Payment.",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R9": {
+    "answered": true,
+    "answer": "To ensure your website works well on mobile phones without a dedicated app, you can utilize URL-based WebView sections with no-code app builders that load your website URL, or build a fully native mobile app using custom development and the Brilliant Directories API [5]. Additionally, you can adjust image sizes (such as recommending sizes between 700px X 250px and 1400px X 400px) to accommodate mobile users and screen resolutions [1], and utilize features like the Front-End Optimization: Mobile Preloader to improve mobile pagespeed scores [3].",
+    "citations": [
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000238-recommended-image-sizes-homepage-background-image-profile-image-logo-image-"
+      },
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000090018-09-23-22-software-updates"
+      },
+      {
+        "title": "What Do You Need Help With?",
+        "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008202-how-to-turn-the-brilliant-directories-directory-website-into-a-mobile-application-for-apple-android"
+      }
+    ],
+    "ticket_id": null
+  },
+  "R10": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 14
+  },
+  "R11": {
+    "answered": false,
+    "answer": "I don't know from the help center.",
+    "citations": [],
+    "ticket_id": 15
+  }
+}
